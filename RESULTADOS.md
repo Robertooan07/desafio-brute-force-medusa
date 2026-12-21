@@ -1,5 +1,7 @@
 # Resultados da execução
 
+> **Status: execução do laboratório pendente.** A documentação (metodologia, comandos, wordlists e defesas) está completa no [README](README.md). Esta seção será preenchida com a execução real do Medusa nas VMs e as evidências. Veja [COMO-FINALIZAR.md](COMO-FINALIZAR.md).
+>
 > Preencha com a sua execução no laboratório. As partes entre `< >` são para você substituir.
 
 ## Ambiente
