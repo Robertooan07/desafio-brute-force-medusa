@@ -1,0 +1,11 @@
+msfadmin
+123456
+password
+admin
+root
+12345678
+qwerty
+senha
+service
+postgres
+abc123

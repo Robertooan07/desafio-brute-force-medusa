@@ -1,0 +1,4 @@
+# nada sensível deve entrar no repositório
+*.log
+.DS_Store
+Thumbs.db
